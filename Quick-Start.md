@@ -2,7 +2,7 @@
 
 ## 1.) Installation
 Get a copy of the project and build it.
-* Current GIT location: https://github.com/ilazarov/FreeEedUI
+* Current GIT location: https://github.com/markkerzner/FreeEedUI
 * Build it with Maven: mvn clean install war:war
 
 ## 2.) Run the application
