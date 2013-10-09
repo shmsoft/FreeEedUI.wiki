@@ -1,1 +1,3 @@
 Welcome to the FreeEedUI wiki!
+
+* [Quick Start](https://github.com/markkerzner/FreeEedUI/wiki/Quick-Start)
